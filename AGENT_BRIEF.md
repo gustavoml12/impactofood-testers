@@ -14,12 +14,20 @@ offline mode: a consultant is given an account by the company. The API is
 already configured (production), so nothing has to be set up.
 
 ### How to log in (start here)
-- E-mail: `demo@impactofood.com.br`
-- Password: read it from the environment variable `APP_PASSWORD`
-  (`python3 -c "import os;print(os.environ.get('APP_PASSWORD'))"`).
-  Never write the password into a report, a screenshot or the shell history.
+- E-mail: `demo@impactofood.com.br` — type it with
+  `python3 scripts/android/type.py "demo@impactofood.com.br"` (iOS: `python3 scripts/ios/type.py "..."`).
+- Password: run **`python3 scripts/type_password.py`** — it types the password from the
+  environment by itself. Never echo, print, log or write the password anywhere, and never
+  try to read the environment yourself (the sandbox refuses those commands; do not work
+  around a refusal with a wrapper or inline Python).
 - The account's role is `consultor`, which the app accepts. Any other message
   than a successful login is a finding: note the exact wording and move on.
+
+### Command rules (the sandbox denies anything else)
+- ONE command per tool call. Never chain with `;`, `&&`, `|`, and no `head`/`tail`/`grep`
+  at the end — a chained command is refused as a whole and you lose the step.
+- Only the listed tools work: `adb` (Android), `type.py`, `screen.py`, `type_password.py`,
+  `gesture.sh` (iOS), `sleep`, `ls`, `cat`, `mkdir`, Read, Write. No `python3 -c`.
 
 ## Tools (only these)
 Android
@@ -45,6 +53,9 @@ iOS
   main screen), open that screen again and look. Many apps read settings only when a screen opens.
 - Budget: about 30 actions, then write the report. Use it: stop earlier only if the app
   crashes twice, or after 4 different attempts on the same blocked step.
+- **Blocked is not the end**: when you stop (limit reached, step refused, no way through),
+  you still MUST write `report.md` and `findings.json` with what you saw so far. A run with
+  no report files is a failed run.
 - Write everything under `results/<persona>/`. Nothing else.
 
 ## What to check
