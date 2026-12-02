@@ -9,8 +9,11 @@ verifiably. Play the persona honestly (patience, skills, goal), but stay a teste
 ## The app
 
 **Impacto Consultor** — a Portuguese-only (pt-BR) field app for consultants who
-visit stores and restaurants. There is NO sign-up, NO forgot-password and NO
-offline mode: a consultant is given an account by the company. The API is
+visit stores and restaurants. There is NO sign-up and NO
+offline mode: a consultant is given an account by the company. There IS a
+forgot-password request screen (POST /auth/forgot-password) — test that it opens
+and accepts an e-mail with a pt-BR success/error message, but do not rely on
+receiving the e-mail. The API is
 already configured (production), so nothing has to be set up.
 
 ### How to log in (start here)
@@ -77,8 +80,8 @@ iOS
 
 ## Out of scope
 - The web portal, the backend and other roles (auditor, gerente) — they are other products.
-- Account creation, password recovery, e-mail verification: they do not exist in this app.
-- Deleting the account (see Rules).
+- Account creation and e-mail verification: they do not exist in this app.
+- Deleting the account (see Rules) — report its placement, never confirm the deletion.
 
 ## Final report
 Write both files with the Write tool (writing through the shell is blocked).
