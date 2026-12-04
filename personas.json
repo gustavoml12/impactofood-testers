@@ -6,8 +6,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Do it without help at Android's large text size: nothing cut off.",
     "locale": "en-GB",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "name": "Small phone, Android 11",
@@ -24,8 +24,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Do it as fast as possible, skipping every optional step, in dark mode.",
     "locale": "en-US",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "name": "Pixel 7, Android 14",
@@ -42,8 +42,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Do the whole flow with an Arabic system locale and report any layout break.",
     "locale": "ar-EG",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "name": "Pixel 6, Android 13",
@@ -60,8 +60,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Do it in short sessions, leaving the app and coming back on a flaky connection.",
     "locale": "ja-JP",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "name": "Pixel 4, Android 11",
@@ -79,8 +79,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Read every screen at Android's 200% font size without zooming, then do one activity.",
     "locale": "en-US",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "name": "Pixel 7, Android 14, 200% font",
@@ -98,8 +98,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Use the whole flow on the tablet and judge whether the layout fits the big screen.",
     "locale": "es-ES",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "name": "Pixel Tablet, Android 14",
@@ -116,8 +116,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Understand what the app is for and finish one visit without help, careful with every button.",
     "locale": "hi-IN",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "name": "Small phone, Android 10",
@@ -134,8 +134,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Go through every screen and check that each label is readable and not cut off.",
     "locale": "ru-RU",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "name": "Pixel 5, Android 12",
@@ -152,8 +152,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Get to the visit flow as fast as possible and do it twice in a row; check nothing depends on telling red and green apart.",
     "locale": "pt-BR",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "name": "Pixel 3a, Android 12",
@@ -171,8 +171,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Type Turkish characters, emoji and very long text into every text field of the flow.",
     "locale": "tr-TR",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "name": "Pixel 8, Android 15",
@@ -189,8 +189,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Do the whole flow as a Brazilian consultant between two store visits.",
     "locale": "pt-BR",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPhone 15",
@@ -206,8 +206,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Refuse the location permission, then report exactly what the app does at check-in, and whether letting it in later (system settings) fixes it.",
     "locale": "fr-FR",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPhone SE (3rd generation)",
@@ -223,8 +223,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Complete the flow, then try to break it with odd inputs on the iPad with large text.",
     "locale": "de-DE",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPad Air 11-inch (M2)",
@@ -240,8 +240,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Do the whole flow quickly, as if between two meetings.",
     "locale": "en-US",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPhone 16 Pro Max",
@@ -257,8 +257,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Explore everything and decide whether she would recommend it; dark mode throughout.",
     "locale": "ja-JP",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPhone 16",
@@ -274,8 +274,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Do the whole flow under an Arabic system locale and report every layout or mirroring break.",
     "locale": "ar-SA",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPhone 16 Pro",
@@ -291,8 +291,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Use the flow, leave the app in the middle of it, come back and check the state survived.",
     "locale": "es-MX",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPad mini (A17 Pro)",
@@ -308,8 +308,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Finish one activity: every button must stay readable and reachable at the largest text size.",
     "locale": "sv-SE",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPhone SE (3rd generation)",
@@ -327,8 +327,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Read every screen, including fine print, and check wording, dates and times in Portuguese.",
     "locale": "it-IT",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPhone 16 Plus",
@@ -344,8 +344,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Use the flow on the big iPad and report wasted space or squashed layout.",
     "locale": "ko-KR",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPad Pro 13-inch (M4)",
@@ -361,8 +361,8 @@
     "goal": "Log in with the demo account, open today's agenda, start a visit, check in with location, run one activity with a photo and an audio note, then finish the visit. Complete the flow and check every number, date and time (journey clock) is right.",
     "locale": "zh-CN",
     "geo": [
-      -23.5505,
-      -46.6333
+      -23.561414,
+      -46.655881
     ],
     "device": {
       "simulator": "iPhone 16e",
